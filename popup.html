@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>How Online Are U?</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="dm-header">
+      <div class="dm-title">
+        <img src="icons/icon-32.png" alt="" class="dm-logo-img" width="22" height="22" />
+        <h1>How Online Are U?</h1>
+      </div>
+      <button id="dm-refresh-ai" class="dm-icon-btn" title="Recalculate verdict" aria-label="Refresh">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="23 4 23 10 17 10"></polyline>
+          <polyline points="1 20 1 14 7 14"></polyline>
+          <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+        </svg>
+      </button>
+    </header>
+
+    <section class="dm-section dm-domains">
+      <div class="dm-section-head">
+        <h2>Today's sites</h2>
+        <span id="dm-total-time" class="dm-meta">0m</span>
+      </div>
+      <div id="dm-domain-list" class="dm-domain-list">
+        <div class="dm-empty">No activity tracked yet today.</div>
+      </div>
+    </section>
+
+    <section class="dm-section dm-verdict">
+      <div class="dm-section-head">
+        <h2>Verdict</h2>
+      </div>
+      <div id="dm-verdict-body" class="dm-verdict-body">
+        <div class="dm-verdict-row">
+          <span id="dm-verdict-label" class="dm-verdict-label dm-verdict-mixed">—</span>
+          <span id="dm-verdict-score" class="dm-verdict-score">—</span>
+        </div>
+        <p id="dm-verdict-summary" class="dm-verdict-summary">Browse a bit and your verdict will show up here.</p>
+        <p id="dm-verdict-projection" class="dm-verdict-projection"></p>
+      </div>
+    </section>
+
+    <section class="dm-section dm-calendar">
+      <div class="dm-section-head">
+        <h2 id="dm-calendar-title">Month</h2>
+        <div class="dm-cal-nav">
+          <button id="dm-cal-prev" class="dm-icon-btn" aria-label="Previous month">‹</button>
+          <button id="dm-cal-next" class="dm-icon-btn" aria-label="Next month">›</button>
+        </div>
+      </div>
+      <div id="dm-calendar" class="dm-calendar-grid"></div>
+      <div class="dm-cal-legend">
+        <span><i class="dm-dot dm-dot-productive"></i>productive</span>
+        <span><i class="dm-dot dm-dot-mixed"></i>mixed</span>
+        <span><i class="dm-dot dm-dot-lazy"></i>lazy</span>
+      </div>
+    </section>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
